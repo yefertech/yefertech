@@ -19,35 +19,22 @@ Desde Colombia, exploro la intersección entre tecnología y gestión pública, 
 
 **Frontend y aplicaciones**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-102A43?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-151C26?style=flat-square&logo=nextdotjs&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro-151C26?style=flat-square&logo=astro&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![TypeScript, JavaScript, React, Next.js, Astro, Vite, Flutter y CSS](assets/technologies/frontend.svg)
 
 **Backend y datos**
 
-![Node.js](https://img.shields.io/badge/Node.js-244B36?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-164B35?style=flat-square&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-164B35?style=flat-square&logo=supabase&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-174C69?style=flat-square&logo=sqlite&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-24364B?style=flat-square&logo=prisma&logoColor=white)
+![Node.js, PostgreSQL, MongoDB, Supabase, SQLite, Prisma, Mongoose y Drizzle](assets/technologies/backend.svg)
 
 **Automatización y despliegue**
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-23483A?style=flat-square)
-![Git](https://img.shields.io/badge/Git-24364B?style=flat-square&logo=git&logoColor=F05032)
-![Netlify](https://img.shields.io/badge/Netlify-102A43?style=flat-square&logo=netlify&logoColor=00C7B7)
-![Vercel](https://img.shields.io/badge/Vercel-151C26?style=flat-square&logo=vercel&logoColor=white)
+![Docker, Playwright, Git, Netlify, Vercel y OpenRouter](assets/technologies/tools.svg)
 
 ## Proyectos públicos destacados
 
-| Proyecto | Propósito |
-| :--- | :--- |
-| [**Umbral**](https://github.com/yefertech/umbral) | Plataforma de aprendizaje progresivo para preparación de convocatorias públicas. |
-| [**ProcesUX**](https://github.com/yefertech/procesux) | Exploración y revisión guiada de procesos y procedimientos. |
+<p align="center">
+  <a href="https://github.com/yefertech/umbral"><img src="assets/projects/umbral.svg" width="47%" alt="Umbral — Aprendizaje progresivo y práctica"></a>
+  <a href="https://github.com/yefertech/procesux"><img src="assets/projects/procesux.svg" width="47%" alt="ProcesUX — Procesos y procedimientos"></a>
+</p>
 
 Otros desarrollos se orientan a gestión documental, planeación territorial, inventarios, gobierno digital, seguridad y automatización. Los proyectos privados y sus datos se mantienen bajo acceso restringido.
 
