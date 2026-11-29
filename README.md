@@ -31,23 +31,23 @@ Desde Colombia, exploro la intersección entre tecnología y gestión pública, 
 
 ## Ecosistema de proyectos
 
-Selección de soluciones y prototipos representativos de YeferTech, organizados por su propósito. El candado identifica repositorios privados y el globo, repositorios públicos.
+Selección de soluciones y prototipos recientes de YeferTech, con actividad de desarrollo desde octubre de 2026, organizados por su propósito. El candado identifica repositorios privados y el globo, repositorios públicos.
 
 **Gobierno digital y gestión pública**
 
-![Ventanix, TerrUX, Nexus, Inventux, SedeUX, ProcesUX, Procesos Alcaldía y AppUI Validator](assets/projects/catalog-govtech.svg)
+![Ventanix, TerrUX, Nexus, Inventux, SedeUX y Procesos Alcaldía](assets/projects/catalog-govtech.svg)
 
 **Ciberseguridad y automatización**
 
-![IRIS, Don Cívico Digital, SECOP Sync y SECOP II Automatizador](assets/projects/catalog-security.svg)
+![IRIS, Don Cívico Digital y SECOP II Automatizador](assets/projects/catalog-security.svg)
 
 **Educación e innovación**
 
 ![Umbral y Sismo Red](assets/projects/catalog-education.svg)
 
-Explorar proyectos públicos: [ProcesUX](https://github.com/yefertech/procesux) · [Umbral](https://github.com/yefertech/umbral) · [Sismo Red](https://github.com/yefertech/Sismo-Red).
+Explorar proyectos públicos: [Umbral](https://github.com/yefertech/umbral) · [Sismo Red](https://github.com/yefertech/Sismo-Red).
 
-Sismo Red es un prototipo comunitario y no sustituye sistemas oficiales de alerta sísmica. Los proyectos privados mantienen su acceso restringido; esta selección no implica que todos los productos estén en producción.
+Sismo Red es un prototipo comunitario y no sustituye sistemas oficiales de alerta sísmica. Ventanix e IRIS continúan en desarrollo. Los proyectos privados mantienen su acceso restringido; esta selección no implica que todos los productos estén en producción.
 
 ## Actividad y código
 
