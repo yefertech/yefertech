@@ -31,46 +31,23 @@ Desde Colombia, exploro la intersección entre tecnología y gestión pública, 
 
 ## Ecosistema de proyectos
 
-Soluciones, prototipos y proyectos de formación, organizados por su propósito y no por la visibilidad del código. Los iconos de candado identifican desarrollos privados; los de globo, repositorios públicos.
+Selección de soluciones y prototipos representativos de YeferTech, organizados por su propósito. El candado identifica repositorios privados y el globo, repositorios públicos.
 
 **Gobierno digital y gestión pública**
 
-![Ventanix, TerrUX, Nexus, Inventux, SedeUX, ProcesUX, Procesos Alcaldía, AppUI Validator, Pasivux y Filesoft](assets/projects/catalog-govtech.svg)
+![Ventanix, TerrUX, Nexus, Inventux, SedeUX, ProcesUX, Procesos Alcaldía y AppUI Validator](assets/projects/catalog-govtech.svg)
 
 **Ciberseguridad y automatización**
 
-![IRIS, Don Cívico Digital, SECOP Sync, SECOP II Automatizador, ESICORP, SQL Server Auto Backups, CMS Backups y Soporte](assets/projects/catalog-security.svg)
+![IRIS, Don Cívico Digital, SECOP Sync y SECOP II Automatizador](assets/projects/catalog-security.svg)
 
-**Educación, innovación y aplicaciones**
+**Educación e innovación**
 
-![Umbral, Sismo Red, Chatbot, Agenda UNAD, Detalles Lulu y Graduation Project](assets/projects/catalog-education.svg)
+![Umbral y Sismo Red](assets/projects/catalog-education.svg)
 
-Repositorios públicos de este catálogo: [ProcesUX](https://github.com/yefertech/procesux) · [ESICORP](https://github.com/yefertech/script-envio-seguro-esicorp) · [Umbral](https://github.com/yefertech/umbral) · [Sismo Red](https://github.com/yefertech/Sismo-Red).
+Explorar proyectos públicos: [ProcesUX](https://github.com/yefertech/procesux) · [Umbral](https://github.com/yefertech/umbral) · [Sismo Red](https://github.com/yefertech/Sismo-Red).
 
-Sismo Red es un prototipo comunitario, no un sistema oficial de alerta sísmica. ESICORP es experimental y no se presenta como auditado. El catálogo no implica que todos los productos estén en producción.
-
-<details>
-<summary><strong>Componentes y otros desarrollos</strong></summary>
-
-| Proyecto | Repositorios y propósito |
-| :--- | :--- |
-| Filesoft | `software-correspondencia`, `filesoft-backend`, `filesoft-frontend`, `filesoft-web-app` — gestión de correspondencia; alcance de la aplicación web por confirmar. |
-| Pasivux | `passive-analysis`, `passive-analysis-api` — interfaz y API de análisis presupuestal; alcance de la interfaz por confirmar. |
-| Soporte | `soporte-api`, `soporte-app` — servicios e interfaz de soporte.* |
-| Detalles Lulu | `detalles-lulu`, `api-detalles-lulu`, `front-detalles-lulu` — sitio comercial y componentes.* |
-| Agenda UNAD | `api-agenda-unad`, `front-agenda-unad` — API e interfaz académica.* |
-| Gestión Alcaldía | `gestion-alcaldia` — gestión municipal.* |
-| Cuestionario de actualización | `cuestionario-actualizacion-plataforma` — actualización de plataforma.* |
-| Evaluación de licitación | `evaluacion-licitacion` — evaluación de licitaciones.* |
-| Freelancer Project | `freelancer-project` — sitio de servicios profesionales.* |
-| Frontend Store | `frontend-store` — interfaz de tienda web.* |
-| Blog Café | `blog-cafe` — sitio temático de café.* |
-| Festival Música | `festival-musica` — sitio temático de festival musical.* |
-| PWA Course | `pwa-course` — formación en aplicaciones progresivas.* |
-
-</details>
-
-\* Descripciones preliminares, basadas en el nombre o documentación básica. Los proyectos privados conservan su acceso restringido.
+Sismo Red es un prototipo comunitario y no sustituye sistemas oficiales de alerta sísmica. Los proyectos privados mantienen su acceso restringido; esta selección no implica que todos los productos estén en producción.
 
 ## Actividad y código
 
