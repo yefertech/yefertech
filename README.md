@@ -29,87 +29,48 @@ Desde Colombia, exploro la intersección entre tecnología y gestión pública, 
 
 ![Docker, Playwright, Git, Netlify, Vercel y OpenRouter](assets/technologies/tools.svg)
 
-## Proyectos públicos destacados
+## Ecosistema de proyectos
 
-<p align="center">
-  <a href="https://github.com/yefertech/umbral"><img src="assets/projects/umbral.svg" width="47%" alt="Umbral — Aprendizaje progresivo y práctica"></a>
-  <a href="https://github.com/yefertech/procesux"><img src="assets/projects/procesux.svg" width="47%" alt="ProcesUX — Procesos y procedimientos"></a>
-</p>
+Soluciones, prototipos y proyectos de formación, organizados por su propósito y no por la visibilidad del código. Los iconos de candado identifican desarrollos privados; los de globo, repositorios públicos.
 
-<p align="center">
-  <a href="https://github.com/yefertech/Sismo-Red"><img src="assets/projects/sismo-red.svg" width="47%" alt="Sismo Red — prototipo de medición comunitaria"></a>
-  <a href="https://github.com/yefertech/script-envio-seguro-esicorp"><img src="assets/projects/esicorp.svg" width="47%" alt="ESICORP — prototipo de transferencia SFTP"></a>
-</p>
+**Gobierno digital y gestión pública**
 
-Sismo Red es un prototipo comunitario y no sustituye sistemas oficiales de alerta sísmica. ESICORP se presenta como proyecto experimental, sin afirmar una auditoría de seguridad.
+![Ventanix, TerrUX, Nexus, Inventux, SedeUX, ProcesUX, Procesos Alcaldía, AppUI Validator, Pasivux y Filesoft](assets/projects/catalog-govtech.svg)
 
-Otros desarrollos se orientan a gestión documental, planeación territorial, inventarios, gobierno digital, seguridad y automatización. Los proyectos privados y sus datos se mantienen bajo acceso restringido.
+**Ciberseguridad y automatización**
 
-## Portafolio de desarrollo privado
+![IRIS, Don Cívico Digital, SECOP Sync, SECOP II Automatizador, ESICORP, SQL Server Auto Backups, CMS Backups y Soporte](assets/projects/catalog-security.svg)
 
-Además de los proyectos públicos, mantengo **36 repositorios privados** que abarcan productos, componentes, prototipos y ejercicios de formación. El código y los datos permanecen restringidos; las descripciones indican el propósito general, no un estado de producción ni una certificación.
+**Educación, innovación y aplicaciones**
+
+![Umbral, Sismo Red, Chatbot, Agenda UNAD, Detalles Lulu y Graduation Project](assets/projects/catalog-education.svg)
+
+Repositorios públicos de este catálogo: [ProcesUX](https://github.com/yefertech/procesux) · [ESICORP](https://github.com/yefertech/script-envio-seguro-esicorp) · [Umbral](https://github.com/yefertech/umbral) · [Sismo Red](https://github.com/yefertech/Sismo-Red).
+
+Sismo Red es un prototipo comunitario, no un sistema oficial de alerta sísmica. ESICORP es experimental y no se presenta como auditado. El catálogo no implica que todos los productos estén en producción.
 
 <details>
-<summary><strong>GovTech y gestión institucional · 16 repositorios</strong></summary>
+<summary><strong>Componentes y otros desarrollos</strong></summary>
 
-| Proyecto / repositorio | Propósito |
+| Proyecto | Repositorios y propósito |
 | :--- | :--- |
-| **Ventanix** · `ventanix` | Gestión de correspondencia, trámites y PQRSD; prototipo. |
-| **TerrUX** · `terrux` | Planeación territorial, metas, proyectos y seguimiento presupuestal. |
-| **Nexus** · `nexus` | Gestión de Gobierno Digital y evidencias de cumplimiento TIC. |
-| **Inventux** · `inventux` | Gestión de inventarios y activos. |
-| **SedeUX** · `sedeux` | Preparación y clasificación inteligente de publicaciones institucionales. |
-| **Procesos Alcaldía** · `procesos-alcaldia` | Gestión administrativa de contratos, pagos y reportes. |
-| **Software de correspondencia** · `software-correspondencia` | Recepción, asignación y seguimiento de solicitudes ciudadanas. |
-| **Filesoft Backend** · `filesoft-backend` | Servicios de datos para la gestión de correspondencia. |
-| **Filesoft Frontend** · `filesoft-frontend` | Interfaz de gestión y seguimiento de correspondencia. |
-| **Filesoft Web App** · `filesoft-web-app` | Aplicación web de la familia Filesoft (alcance por confirmar). |
-| **Gestión Alcaldía** · `gestion-alcaldia` | Aplicación orientada a gestión municipal (alcance por confirmar). |
-| **Cuestionario de actualización** · `cuestionario-actualizacion-plataforma` | Cuestionario para actualización de plataforma (alcance por confirmar). |
-| **Evaluación de licitación** · `evaluacion-licitacion` | Herramienta orientada a evaluación de licitaciones (alcance por confirmar). |
-| **AppUI Validator** · `appui-validator` | Validación de datos presupuestales y contractuales. |
-| **Pasivux — interfaz** · `passive-analysis` | Interfaz asociada al análisis de pasivos (alcance por confirmar). |
-| **Pasivux API** · `passive-analysis-api` | Procesamiento y análisis de obligaciones presupuestales. |
+| Filesoft | `software-correspondencia`, `filesoft-backend`, `filesoft-frontend`, `filesoft-web-app` — gestión de correspondencia; alcance de la aplicación web por confirmar. |
+| Pasivux | `passive-analysis`, `passive-analysis-api` — interfaz y API de análisis presupuestal; alcance de la interfaz por confirmar. |
+| Soporte | `soporte-api`, `soporte-app` — servicios e interfaz de soporte.* |
+| Detalles Lulu | `detalles-lulu`, `api-detalles-lulu`, `front-detalles-lulu` — sitio comercial y componentes.* |
+| Agenda UNAD | `api-agenda-unad`, `front-agenda-unad` — API e interfaz académica.* |
+| Gestión Alcaldía | `gestion-alcaldia` — gestión municipal.* |
+| Cuestionario de actualización | `cuestionario-actualizacion-plataforma` — actualización de plataforma.* |
+| Evaluación de licitación | `evaluacion-licitacion` — evaluación de licitaciones.* |
+| Freelancer Project | `freelancer-project` — sitio de servicios profesionales.* |
+| Frontend Store | `frontend-store` — interfaz de tienda web.* |
+| Blog Café | `blog-cafe` — sitio temático de café.* |
+| Festival Música | `festival-musica` — sitio temático de festival musical.* |
+| PWA Course | `pwa-course` — formación en aplicaciones progresivas.* |
 
 </details>
 
-<details>
-<summary><strong>Automatización, seguridad e infraestructura · 9 repositorios</strong></summary>
-
-| Proyecto / repositorio | Propósito |
-| :--- | :--- |
-| **IRIS** · `iris` | Preparación institucional ante incidentes de ciberseguridad. |
-| **SECOP Sync** · `secop-sync` | Automatización de gestión documental financiera. |
-| **SECOP II Automatizador** · `electron-secop-automatizer` | Consulta y organización de documentos contractuales. |
-| **Don Cívico Digital** · `don-civico-digital` | Educación interactiva y cultura de seguridad digital. |
-| **SQL Server Auto Backups** · `sqlserver-auto-backups` | Automatización de respaldos SQL Server (alcance por confirmar). |
-| **CMS Backups** · `cms-backups` | Respaldos de contenidos CMS (alcance por confirmar). |
-| **Soporte API** · `soporte-api` | Servicios backend de soporte (alcance por confirmar). |
-| **Soporte App** · `soporte-app` | Aplicación web de soporte (alcance por confirmar). |
-| **Chatbot** · `chatbot` | Proyecto académico de chatbot en Python. |
-
-</details>
-
-<details>
-<summary><strong>Comercio, desarrollo web y formación · 11 repositorios</strong></summary>
-
-| Proyecto / repositorio | Propósito |
-| :--- | :--- |
-| **Freelancer Project** · `freelancer-project` | Proyecto web orientado a servicios profesionales (alcance por confirmar). |
-| **Detalles Lulu** · `detalles-lulu` | Proyecto web de marca comercial (alcance por confirmar). |
-| **Detalles Lulu API** · `api-detalles-lulu` | API del proyecto Detalles Lulu (alcance por confirmar). |
-| **Detalles Lulu Frontend** · `front-detalles-lulu` | Interfaz React del proyecto Detalles Lulu (alcance por confirmar). |
-| **Frontend Store** · `frontend-store` | Interfaz de tienda web (alcance por confirmar). |
-| **Blog Café** · `blog-cafe` | Proyecto de sitio web temático de café (alcance por confirmar). |
-| **Festival Música** · `festival-musica` | Proyecto web temático de festival musical (alcance por confirmar). |
-| **PWA Course** · `pwa-course` | Proyecto de formación en aplicaciones web progresivas (alcance por confirmar). |
-| **Agenda UNAD API** · `api-agenda-unad` | API de agenda académica (alcance por confirmar). |
-| **Agenda UNAD Frontend** · `front-agenda-unad` | Interfaz Vue de agenda académica (alcance por confirmar). |
-| **Graduation Project Document** · `graduation-project-document` | Documentación de proyecto de grado (alcance por confirmar). |
-
-</details>
-
-> Las entradas marcadas «alcance por confirmar» son descripciones preliminares inferidas del nombre o documentación básica del repositorio.
+\* Descripciones preliminares, basadas en el nombre o documentación básica. Los proyectos privados conservan su acceso restringido.
 
 ## Actividad y código
 
