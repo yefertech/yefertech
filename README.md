@@ -36,6 +36,13 @@ Desde Colombia, exploro la intersección entre tecnología y gestión pública, 
   <a href="https://github.com/yefertech/procesux"><img src="assets/projects/procesux.svg" width="47%" alt="ProcesUX — Procesos y procedimientos"></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/yefertech/Sismo-Red"><img src="assets/projects/sismo-red.svg" width="47%" alt="Sismo Red — prototipo de medición comunitaria"></a>
+  <a href="https://github.com/yefertech/script-envio-seguro-esicorp"><img src="assets/projects/esicorp.svg" width="47%" alt="ESICORP — prototipo de transferencia SFTP"></a>
+</p>
+
+Sismo Red es un prototipo comunitario y no sustituye sistemas oficiales de alerta sísmica. ESICORP se presenta como proyecto experimental, sin afirmar una auditoría de seguridad.
+
 Otros desarrollos se orientan a gestión documental, planeación territorial, inventarios, gobierno digital, seguridad y automatización. Los proyectos privados y sus datos se mantienen bajo acceso restringido.
 
 ## Actividad y código
