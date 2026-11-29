@@ -40,6 +40,10 @@ Otros desarrollos se orientan a gestión documental, planeación territorial, in
 
 ## Actividad y código
 
+![Estadísticas públicas de GitHub: repositorios, estrellas, forks y lenguajes](assets/stats/public.svg)
+
+Los lenguajes se calculan por bytes de código detectados en repositorios públicos propios, excluyendo forks y el README de perfil; no representan horas trabajadas ni nivel de dominio.
+
 [Explorar repositorios públicos](https://github.com/yefertech?tab=repositories) · [Actividad de GitHub](https://github.com/yefertech)
 
 ---
